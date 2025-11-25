@@ -1,0 +1,25 @@
+{
+  "name": "intro-to-backend",
+  "version": "1.0.0",
+  "description": "a tutorial for backend node.js",
+  "keywords": [
+    "nodejs",
+    "backend",
+    "tutorial"
+  ],
+  "homepage": "https://github.com/maverick447/intro-to-backend#readme",
+  "bugs": {
+    "url": "https://github.com/maverick447/intro-to-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maverick447/intro-to-backend.git"
+  },
+  "license": "ISC",
+  "author": "Prashanth Ramachandran",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
